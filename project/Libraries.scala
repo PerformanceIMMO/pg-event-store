@@ -1,7 +1,7 @@
 import sbt.*
 
 object Libraries {
-  val zio_version = "2.1.28"
+  val zio_version = "2.2.0"
   val doobie_version = "1.0.0-RC14"
 
   val zio = Seq(
