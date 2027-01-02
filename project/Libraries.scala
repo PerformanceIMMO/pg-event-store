@@ -16,7 +16,7 @@ object Libraries {
   )
 
   val `zio-json-libs` = Seq(
-    "dev.zio" %% "zio-json" % "1.1.3"
+    "dev.zio" %% "zio-json" % "1.2.0"
   )
 
   val doobie = Seq(
